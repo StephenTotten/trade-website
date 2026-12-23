@@ -259,9 +259,9 @@ h2 em {
   min-height: 100%;
   background-image:
     linear-gradient(90deg, rgba(16, 18, 20, 0.1), rgba(16, 18, 20, 0.02) 35%, rgba(16, 18, 20, 0.35)),
-    url("assets/images/10.jpg");
-  background-position: center, right center;
-  background-size: cover, auto 145%;
+    url("assets/images/Jace.png");
+  background-position: center, 47% center;
+  background-size: cover, auto 140%;
   background-repeat: no-repeat;
 }
 
@@ -392,7 +392,7 @@ h2 em {
   width: 100%;
   aspect-ratio: 0.91;
   object-fit: cover;
-  object-position: left center;
+  object-position: 20% center;
   filter: saturate(0.65);
 }
 
@@ -460,8 +460,8 @@ h2 em {
   position: absolute;
   inset: 0 42% 0 0;
   background:
-    radial-gradient(ellipse at 44% 42%, rgba(84, 112, 121, 0.22), transparent 42%),
-    linear-gradient(140deg, #0d1012, #1d282d 58%, #141719);
+    linear-gradient(140deg, rgba(13, 16, 18, 0.18), rgba(29, 40, 45, 0.24) 58%, rgba(20, 23, 25, 0.38)),
+    url("assets/images/IMG_7909.png") center / auto 110% no-repeat;
 }
 
 .world-copy {
@@ -566,10 +566,7 @@ h2 em {
 
 .cast-image img {
   width: 100%;
-  max-height: 470px;
-  aspect-ratio: 2.15;
-  object-fit: cover;
-  object-position: center 38%;
+  height: auto;
   filter: saturate(0.72);
 }
 
@@ -638,9 +635,9 @@ h2 em {
   width: 100%;
   aspect-ratio: 1.35;
   object-fit: cover;
-  object-position: right center;
+  object-position: 55% center;
   filter: saturate(0.7);
-  transform: scale(1.28);
+  transform: scale(1.05);
   transform-origin: right center;
 }
 
@@ -703,6 +700,21 @@ h2 em {
 .contact > p:not(.eyebrow) {
   margin-right: auto;
   margin-left: auto;
+}
+
+.contact-status {
+  color: var(--paper);
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-decoration-color: var(--accent);
+  text-underline-offset: 0.3em;
+  text-transform: none;
+  transition: color 160ms ease;
+}
+
+.contact-status:hover {
+  color: var(--accent);
 }
 
 .site-footer {
@@ -834,8 +846,8 @@ h2 em {
   .hero-art {
     position: absolute;
     inset: 0 0 35% 0;
-    background-position: center, 76% center;
-    background-size: cover, auto 145%;
+    background-position: center, 73% center;
+    background-size: cover, auto 140%;
   }
 
   .hero-art-label {
@@ -907,8 +919,8 @@ h2 em {
   .world-image {
     inset: 0;
     background:
-      radial-gradient(ellipse at 48% 34%, rgba(84, 112, 121, 0.32), transparent 46%),
-      linear-gradient(180deg, #101416, #1d282d 55%, #141719);
+      linear-gradient(180deg, rgba(16, 20, 22, 0.24), rgba(29, 40, 45, 0.32) 55%, rgba(20, 23, 25, 0.48)),
+      url("assets/images/IMG_7909.png") center / auto 110% no-repeat;
   }
 
   .world-copy {
@@ -941,11 +953,6 @@ h2 em {
 
   .cast-image {
     margin-top: 1rem;
-  }
-
-  .cast-image img {
-    min-height: 250px;
-    aspect-ratio: 1.2;
   }
 
   .watch {
